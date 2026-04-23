@@ -1,0 +1,6729 @@
+{
+  "service_elements": [
+    {
+      "id": 1,
+      "name": "院前急救费用承担（限境内）",
+      "category": "紧急救援",
+      "base_price": 500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 2,
+      "name": "医疗翻译",
+      "category": "紧急救援",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 3,
+      "name": "安保服务",
+      "category": "紧急救援",
+      "base_price": 300.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 4,
+      "name": "代驾服务",
+      "category": "紧急救援",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 5,
+      "name": "道路救援",
+      "category": "紧急救援",
+      "base_price": 300.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 6,
+      "name": "野外救援",
+      "category": "紧急救援",
+      "base_price": 30000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 7,
+      "name": "急救讲座/急救培训",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 8,
+      "name": "各国急救电话（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 9,
+      "name": "国际出行助手(自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 10,
+      "name": "急救车牌查询 （自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 11,
+      "name": "急救黄页快呼 (自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 12,
+      "name": "急救就医导航（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 13,
+      "name": "使领馆信息（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 14,
+      "name": "120智慧报警（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 15,
+      "name": "AED急救站 (自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 16,
+      "name": "新冠就医指导（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 17,
+      "name": "医疗机构查询（自助）",
+      "category": "紧急救援",
+      "base_price": 0.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 18,
+      "name": "急救指导",
+      "category": "紧急救援",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 19,
+      "name": "急救协助",
+      "category": "紧急救援",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 20,
+      "name": "法律援助安排",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 21,
+      "name": "航班信息及预订协助",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 22,
+      "name": "机场贵宾室协助安排",
+      "category": "旅行援助",
+      "base_price": 250.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 23,
+      "name": "紧急返回居住地国家（限境外）",
+      "category": "旅行援助",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 24,
+      "name": "紧急口讯传递",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 25,
+      "name": "紧急文件递送",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 26,
+      "name": "紧急行程变更协助",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 27,
+      "name": "酒店推荐及预订协助",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 28,
+      "name": "行李延误酒店住宿安排（限境内）",
+      "category": "旅行援助",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 29,
+      "name": "行李延误酒店住宿安排（限境外）",
+      "category": "旅行援助",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 30,
+      "name": "行李丢失盗抢援助",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 31,
+      "name": "药品紧急递送",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 32,
+      "name": "证件丢失援助",
+      "category": "旅行援助",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 33,
+      "name": "境外MSO",
+      "category": "旅行援助",
+      "base_price": 40000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 34,
+      "name": "全程尊享陪护",
+      "category": "旅行援助",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 35,
+      "name": "疗养期的酒店住宿安排（限境内）",
+      "category": "医疗转运",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 36,
+      "name": "疗养期的酒店住宿安排（限境外）",
+      "category": "医疗转运",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 37,
+      "name": "出院助行",
+      "category": "医疗转运",
+      "base_price": 1000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 38,
+      "name": "亲属前往处理后事（限境内）",
+      "category": "医疗转运",
+      "base_price": 8000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 39,
+      "name": "亲属前往处理后事（限境外）",
+      "category": "医疗转运",
+      "base_price": 30000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 40,
+      "name": "亲属探视安排（限境内）",
+      "category": "医疗转运",
+      "base_price": 8000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 41,
+      "name": "亲属探视安排（限境外）",
+      "category": "医疗转运",
+      "base_price": 30000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 42,
+      "name": "丧葬安葬",
+      "category": "医疗转运",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 43,
+      "name": "未成年子女安排（限境内）",
+      "category": "医疗转运",
+      "base_price": 3000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 44,
+      "name": "未成年子女安排（限境外）",
+      "category": "医疗转运",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 45,
+      "name": "医疗送返（限境内）",
+      "category": "医疗转运",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 46,
+      "name": "医疗送返（限境外）",
+      "category": "医疗转运",
+      "base_price": 300000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 47,
+      "name": "医疗转运（限境内）",
+      "category": "医疗转运",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 48,
+      "name": "医疗转运（限境外）",
+      "category": "医疗转运",
+      "base_price": 300000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 49,
+      "name": "遗体/骨灰转运及丧葬（限境内）",
+      "category": "医疗转运",
+      "base_price": 50000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 50,
+      "name": "遗体/骨灰转运及丧葬（限境外）",
+      "category": "医疗转运",
+      "base_price": 180000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 51,
+      "name": "直升机救援",
+      "category": "医疗转运",
+      "base_price": 200000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 52,
+      "name": "转运咨询与评估",
+      "category": "医疗转运",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 53,
+      "name": "理赔受理及材料收集",
+      "category": "创新保险",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 54,
+      "name": "电子健康档案",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 55,
+      "name": "中医体质测评",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 56,
+      "name": "在线心理测评",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 57,
+      "name": "在线疾病科普视频",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 58,
+      "name": "智能导诊",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 59,
+      "name": "智能问药",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 60,
+      "name": "智能问诊",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 61,
+      "name": "药品百科",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 62,
+      "name": "疾病百科",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 63,
+      "name": "医疗资讯",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 64,
+      "name": "在线疾病风险评估",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 65,
+      "name": "专业养生建议",
+      "category": "健康管理",
+      "base_price": 100.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 66,
+      "name": "在线疾病风险管理",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 67,
+      "name": "健康管家",
+      "category": "健康管理",
+      "base_price": 500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 68,
+      "name": "认知功能评估",
+      "category": "健康管理",
+      "base_price": 20.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 69,
+      "name": "认知功能训练",
+      "category": "健康管理",
+      "base_price": 380.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 70,
+      "name": "报告解读",
+      "category": "健康咨询",
+      "base_price": 25.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 71,
+      "name": "电话健康咨询",
+      "category": "健康咨询",
+      "base_price": 25.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 72,
+      "name": "在线健康咨询",
+      "category": "健康咨询",
+      "base_price": 15.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 73,
+      "name": "视频健康咨询",
+      "category": "健康咨询",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 74,
+      "name": "公立三甲-主治-图文咨询",
+      "category": "健康咨询",
+      "base_price": 135.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 75,
+      "name": "公立三甲-主治-电话咨询",
+      "category": "健康咨询",
+      "base_price": 165.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 76,
+      "name": "公立三甲-主治-视频咨询",
+      "category": "健康咨询",
+      "base_price": 180.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 77,
+      "name": "心理健康咨询",
+      "category": "健康咨询",
+      "base_price": 300.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 78,
+      "name": "营养膳食咨询",
+      "category": "健康咨询",
+      "base_price": 50.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 79,
+      "name": "优惠购药",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 80,
+      "name": "原研药折扣服务",
+      "category": "问诊购药",
+      "base_price": 700.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 81,
+      "name": "图文问诊购药（含开方不含药费）",
+      "category": "健康管理",
+      "base_price": 45.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 82,
+      "name": "视频问诊购药（含开方不含药费）",
+      "category": "健康管理",
+      "base_price": 65.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 83,
+      "name": "特药使用服务（含药费）",
+      "category": "健康管理",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0006,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 84,
+      "name": "特械使用服务（含费用）",
+      "category": "健康管理",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0002,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 85,
+      "name": "CAR-T疗法药品使用（含费用）",
+      "category": "健康管理",
+      "base_price": 1290000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 5e-06,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 86,
+      "name": "质子重离子绿通服务",
+      "category": "健康管理",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 87,
+      "name": "质子重离子疗法安排服务（含费用）",
+      "category": "健康管理",
+      "base_price": 300000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 3e-05,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 88,
+      "name": "钇90树脂微球疗法",
+      "category": "健康管理",
+      "base_price": 360000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 89,
+      "name": "临床试验申请",
+      "category": "健康管理",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 90,
+      "name": "全球找药",
+      "category": "健康管理",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 91,
+      "name": "类器官药敏检测",
+      "category": "健康管理",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 92,
+      "name": "靶向基因检测",
+      "category": "健康管理",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 93,
+      "name": "自助预约挂号",
+      "category": "健康管理",
+      "base_price": 10.0,
+      "description": null,
+      "status": "pending_activation",
+      "occurrenceRate": 0.01,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 94,
+      "name": "专家门诊预约（不指定医院不指定医生）",
+      "category": "健康管理",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 95,
+      "name": "专家门诊预约（指定医院不指定医生级别）",
+      "category": "健康管理",
+      "base_price": 500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 96,
+      "name": "专家门诊预约（指定医院指定医生级别）",
+      "category": "健康管理",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 97,
+      "name": "重疾专家门诊预约（指定医院不指定医生级别）",
+      "category": "健康管理",
+      "base_price": 500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 98,
+      "name": "重疾专家门诊预约（指定医院指定医生级别）",
+      "category": "健康管理",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 99,
+      "name": "全疾病绿通（门诊+住院+手术）",
+      "category": "健康管理",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 100,
+      "name": "重疾绿通（门诊+住院+手术）",
+      "category": "健康管理",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 101,
+      "name": "住院/手术协调（全疾病）",
+      "category": "健康管理",
+      "base_price": 22000.0,
+      "description": "单独用相当于指名",
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 102,
+      "name": "住院/手术协调（重疾）",
+      "category": "健康管理",
+      "base_price": 22000.0,
+      "description": "单独用相当于指名",
+      "status": "active",
+      "occurrenceRate": 0.00015,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 103,
+      "name": "检查加急（全疾病）",
+      "category": "健康管理",
+      "base_price": 2500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 104,
+      "name": "检查加急（重疾）",
+      "category": "健康管理",
+      "base_price": 2500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 105,
+      "name": "国内专家二诊意见",
+      "category": "健康管理",
+      "base_price": 300.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 106,
+      "name": "海外专家二诊意见",
+      "category": "健康管理",
+      "base_price": 6800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 107,
+      "name": "国内多学科会诊（全疾病）",
+      "category": "健康管理",
+      "base_price": 2000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 108,
+      "name": "多学科会诊（重疾）",
+      "category": "健康管理",
+      "base_price": 2000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0002,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 109,
+      "name": "海外多学科会诊",
+      "category": "健康管理",
+      "base_price": 20000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 5e-05,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 110,
+      "name": "海外就医（全疾病）",
+      "category": "健康管理",
+      "base_price": 6800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 111,
+      "name": "海外就医（重疾）",
+      "category": "健康管理",
+      "base_price": 6800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 112,
+      "name": "PET/MR检查（含检查费）",
+      "category": "健康管理",
+      "base_price": 8000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 113,
+      "name": "质子重离子绿通（不含费用）",
+      "category": "健康管理",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 114,
+      "name": "质子重离子治疗（含费用）",
+      "category": "健康管理",
+      "base_price": 300000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 3e-05,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 115,
+      "name": "就医陪同-护士4h（全疾病）",
+      "category": "健康管理",
+      "base_price": 280.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 116,
+      "name": "就医陪同-护士4h（重疾）",
+      "category": "健康管理",
+      "base_price": 280.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 117,
+      "name": "就医陪同-护士4h（意外）",
+      "category": "健康管理",
+      "base_price": 280.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0006,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 118,
+      "name": "就医陪同-护士6h",
+      "category": "健康管理",
+      "base_price": 320.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 119,
+      "name": "就医陪同-陪诊师4h",
+      "category": "健康管理",
+      "base_price": 140.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 120,
+      "name": "就医陪同-陪诊师6h",
+      "category": "健康管理",
+      "base_price": 180.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.005,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 121,
+      "name": "住院探访（全疾病）",
+      "category": "健康管理",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 122,
+      "name": "住院探访（重疾）",
+      "category": "健康管理",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 123,
+      "name": "护士上门",
+      "category": "健康管理",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 124,
+      "name": "康复师上门",
+      "category": "健康管理",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 125,
+      "name": "居家康复建议书",
+      "category": "健康管理",
+      "base_price": 80.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 126,
+      "name": "远程居家康复指导",
+      "category": "健康管理",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776680138124,
+      "name": "公立三甲-副高及以上-图文咨询",
+      "category": "健康咨询",
+      "base_price": 180.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776680176251,
+      "name": "公立三甲-副高及以上-电话咨询",
+      "category": "健康咨询",
+      "base_price": 235.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776680367968,
+      "name": "公立三甲-副高及以上-视频咨询",
+      "category": "健康咨询",
+      "base_price": 270.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776681059769,
+      "name": "老年病药使用服务（含药费）",
+      "category": "健康管理",
+      "base_price": 10000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 5e-05,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776681260956,
+      "name": "人工心脏使用服务（含器械费用）",
+      "category": "健康管理",
+      "base_price": 400000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 1e-05,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776738060565,
+      "name": "转诊导医（不指定医生级别）",
+      "category": "健康管理",
+      "base_price": 780.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.006,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776738118251,
+      "name": "转诊导医（指定医生级别）",
+      "category": "健康管理",
+      "base_price": 1080.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.006,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776738157404,
+      "name": "重疾转诊导医（指定医生级别）",
+      "category": "健康管理",
+      "base_price": 1080.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756341064,
+      "name": "院内护工（全疾病）",
+      "category": "健康管理",
+      "base_price": 260.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756360329,
+      "name": "院内护工（重疾）",
+      "category": "健康管理",
+      "base_price": 260.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756385792,
+      "name": "院内护工（意外）",
+      "category": "健康管理",
+      "base_price": 260.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.0001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756526104,
+      "name": "护工上门",
+      "category": "健康管理",
+      "base_price": 260.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756602534,
+      "name": "门/急诊费用垫付",
+      "category": "健康管理",
+      "base_price": 180.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756633593,
+      "name": "住院费用垫付（境内）-半流程",
+      "category": "健康管理",
+      "base_price": 200.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756656571,
+      "name": "住院费用垫付（境内）-全流程",
+      "category": "健康管理",
+      "base_price": 600.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756777342,
+      "name": "入院/出院协助-100公里",
+      "category": "健康管理",
+      "base_price": 500.0,
+      "description": "需评估患者条件",
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756805390,
+      "name": "入院/出院协助-200公里",
+      "category": "健康管理",
+      "base_price": 1000.0,
+      "description": "需评估患者条件",
+      "status": "active",
+      "occurrenceRate": 0.001,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756877639,
+      "name": "接送-不含陪同（1-30km）",
+      "category": "健康管理",
+      "base_price": 100.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776756918212,
+      "name": "接送-不含陪同（31-60km）",
+      "category": "健康管理",
+      "base_price": 260.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757000587,
+      "name": "接送-不含陪同（51-90km）",
+      "category": "健康管理",
+      "base_price": 400.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757042336,
+      "name": "接送-不含陪同（81-120km）",
+      "category": "健康管理",
+      "base_price": 550.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757068725,
+      "name": "接送-不含陪同（101-150km）",
+      "category": "健康管理",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757110049,
+      "name": "接送-不含陪同（151-200km）",
+      "category": "健康管理",
+      "base_price": 1000.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.03,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757159506,
+      "name": "接送-喊陪同（1-30km）",
+      "category": "健康管理",
+      "base_price": 320.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757190306,
+      "name": "接送-含陪同（31-60km）",
+      "category": "健康管理",
+      "base_price": 420.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757231474,
+      "name": "接送-含陪同（51-90km）",
+      "category": "健康管理",
+      "base_price": 600.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757272622,
+      "name": "接送-含陪同（81-120km）",
+      "category": "健康管理",
+      "base_price": 800.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757311467,
+      "name": "接送-含陪同（101-150km）",
+      "category": "健康管理",
+      "base_price": 1200.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 1776757338193,
+      "name": "接送-含陪同（151-200km）",
+      "category": "健康管理",
+      "base_price": 1500.0,
+      "description": null,
+      "status": "active",
+      "occurrenceRate": 0.003,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    }
+  ],
+  "standard_products": [
+    {
+      "id": 1,
+      "name": "免疫早早筛",
+      "category": "健康",
+      "description": "利用微磁共振技术针对人体免疫相关的系统，以等级的角度提供综合免疫能力评估。有便携式、立式机可选。",
+      "pricing_mode": "rental",
+      "strategy": "健康",
+      "project_type": "健康管理-MRI",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "variant": "立式机",
+            "price": 7000.0
+          },
+          {
+            "variant": "便携机",
+            "price": 5000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 2,
+      "name": "全方位人体健康筛查",
+      "category": "健康",
+      "description": "通过微磁共振技术评估人体九大系统的细胞、组织、器官及全身的功能状态，是目前远盟检测项目最全面的一个检测设备。有便携式、立式机可选。",
+      "pricing_mode": "rental",
+      "strategy": "健康",
+      "project_type": "健康管理-MRI",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "variant": "立式机",
+            "price": 7000.0
+          },
+          {
+            "variant": "便携机",
+            "price": 5000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 3,
+      "name": "AI智能检测",
+      "category": "健康",
+      "description": "AI智能健康检测设备，多维度健康评估指标，全面检测人体健康",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-无创微磁",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 50.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 4,
+      "name": "甲状腺疾病筛查",
+      "category": "健康",
+      "description": "利用微磁共振技术对人体的甲状腺功能进行无创、快速的早期筛查，以等级的角度提供参考依据。有便携式、立式机可选。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-MRI",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 5,
+      "name": "多参数监测仪（4合1）",
+      "category": "健康",
+      "description": "二类CFDA认证，便携式慢病管理小助手，血压、血氧、血糖、心电图。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-4合1",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 3500.0
+          },
+          {
+            "price": 3200.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 6,
+      "name": "红细胞影像评估",
+      "category": "健康",
+      "description": "1微升指尖血观测红细胞形态状态与聚焦程度，早期评估心脑血管、心梗、脑梗、消化系统、免疫系统等慢性病风险。",
+      "pricing_mode": "rental",
+      "strategy": "健康",
+      "project_type": "健康管理-红细胞影像",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "variant": "租赁模式",
+            "price": 8000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 7,
+      "name": "动态心电监测（贴片式）",
+      "category": "健康",
+      "description": "二类CFDA认证，连续记录每一次心脏跳动和心肌供血的状況。能够检查出各类心律失常、早期冠心病、对心肌缺血的检出率高，还可进行定位诊断，尤其是症状不典型的心肌梗死或无症状心肌缺血，具有无可替代的临床价值，为多种心脏病的诊断提供可靠的依据。",
+      "pricing_mode": "service",
+      "strategy": "健康",
+      "project_type": "健康管理-心电监测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 8,
+      "name": "心脏守护神（小心电）",
+      "category": "健康",
+      "description": "二类CFDA认证，家庭式心电监测，家人互动，家人圈，朋友圈，随用随检，随时关怀。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-心脏守护神",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 259.0
+          },
+          {
+            "price": 239.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 9,
+      "name": "睡眠监测仪",
+      "category": "健康",
+      "description": "睡眠监测仪应用压电和压阻多传感器组合技术，无接触监测，自动生成睡眠分析报告，监测实时心跳、呼吸、体动、睡眠质量分析等数据。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-无创微磁",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1880.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 10,
+      "name": "远盟鹰瞳眼底筛查",
+      "category": "健康",
+      "description": "鹰瞳人工智能健康风险评估系统，利用人工智能和大数据技术，对国内外大量文献海量视网膜数据、体检数据等进行深度学习与训练。通过视网膜图像可准确识别数十种心血管、脑血管、神经系统、内分泌系统风险或眼部并发症风险。",
+      "pricing_mode": "rental",
+      "strategy": "健康",
+      "project_type": "健康管理-眼底筛查",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "variant": "月度租赁",
+            "price": 6000.0
+          },
+          {
+            "variant": "半季度租赁",
+            "price": 28000.0
+          },
+          {
+            "variant": "年度",
+            "price": 38000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 11,
+      "name": "AI眼健康风险评估",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "rental",
+      "strategy": "健康",
+      "project_type": "健康管理-眼底筛查",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 12,
+      "name": "甲状腺人工智能超声健康管理",
+      "category": "健康",
+      "description": "AI超声-甲状腺超声+人工智能阅片，通过扫查甲状腺实时视频，应用人工智能技术，实时筛查评估风险",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-超声筛查",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 8000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 13,
+      "name": "颈动脉超声筛查",
+      "category": "健康",
+      "description": "AI超声-颈动脉斑块超声+人工智能阅片，通过扫查颈动脉实时视频，应用人工智能技术，实时筛查评估风险",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-超声筛查",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 14,
+      "name": "健康指环",
+      "category": "健康",
+      "description": "健康指环",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-智能穿戴",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 15,
+      "name": "小度音箱",
+      "category": "健康",
+      "description": "健康指环",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-智能穿戴",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 16,
+      "name": "脑电精灵",
+      "category": "健康",
+      "description": "脑电精灵，由“脑电数据监测”和“健康量表采集”二部分组成，可准确评估、预警21种脑疾病早期风险。\n",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-脑健康头等大事",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 17,
+      "name": "肝脏弹性检测",
+      "category": "健康",
+      "description": "通过TE技术对肝脏纤维化程度和脂肪变程度进行快速、定量的无创检测，早期预测肝脏疾病风险，及早干预，延缓肝病病情进展。",
+      "pricing_mode": "service",
+      "strategy": "健康",
+      "project_type": "健康管理-飞波检测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 100.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 18,
+      "name": "胶囊胃镜",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-胶囊胃镜",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 2980.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 19,
+      "name": "心脑宝深度筛查",
+      "category": "健康",
+      "description": "利用MR和双源CT技术，针对高端人群，对心脑血管早期筛查利器。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-PET/MR",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 20,
+      "name": "PET/MR全面深度筛查",
+      "category": "健康",
+      "description": "利用高端稀有、无射线辐射的PET/MR设备，针对高端人群，做全身毫米级肿瘤早期筛查利器。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-PET/MR",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 21,
+      "name": "LY低剂量肺部CT",
+      "category": "健康",
+      "description": "通过薄层CT进行超低剂量肺结节筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-联影影像检测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 230.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 22,
+      "name": "LY3D全脑扫描+MRA动脉瘤筛查",
+      "category": "健康",
+      "description": "通过3.0T磁共振进行毫米级脑动脉瘤筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-联影影像检测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 2000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 23,
+      "name": "LY冠脉血管CT造影",
+      "category": "健康",
+      "description": "通过CT进行冠心病筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-联影影像检测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 2700.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 24,
+      "name": "LY冠脉CTA+AICT-FFR+AI斑块分析",
+      "category": "健康",
+      "description": "通过CT进行冠心病筛查，并应用AI算法无创性评价心肌缺血情况、分析冠脉斑块成分",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-联影影像检测",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "智能设备",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 3800.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 25,
+      "name": "AFP-小心肝",
+      "category": "健康",
+      "description": "肝癌、肝硬化、急性肝炎、慢性活动性肝炎等早期筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 35.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 26,
+      "name": "HP-安你胃",
+      "category": "健康",
+      "description": "幽门螺杆菌筛查，评估胃部疾病发生风险",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 35.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 27,
+      "name": "护“胃”行动",
+      "category": "健康",
+      "description": "50个检测试剂+20个口腔抑菌膏",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 300.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 28,
+      "name": "PPG-噗噗管",
+      "category": "健康",
+      "description": "肠癌、结肠癌、直肠癌无创早期精准筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-无创PPG",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 35.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 29,
+      "name": "URC-无癌先锋",
+      "category": "健康",
+      "description": "胃癌、结直肠癌、肺癌、乳腺癌等多种癌症的无创早期筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-无癌先锋",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 35.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 30,
+      "name": "肾病早期检测",
+      "category": "健康",
+      "description": "通过尿微量蛋白测肾损伤风险",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 31,
+      "name": "心梗早期检测",
+      "category": "健康",
+      "description": "通过对心肌肌钙蛋白的检测，评估当下心梗发病风险",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 32,
+      "name": "卵巢功能早衰检测",
+      "category": "健康",
+      "description": "通过卵泡刺激素检测性腺功能，及更年期提前的风险",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 33,
+      "name": "钙是英雄-成人钙",
+      "category": "健康",
+      "description": "无创检测，检测成年人/老年人体内钙含量情况",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 22.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 34,
+      "name": "钙是英雄-儿童钙",
+      "category": "健康",
+      "description": "无创检测，检测儿童体内钙含量情况",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 22.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 35,
+      "name": "钙是英雄-母乳钙",
+      "category": "健康",
+      "description": "无创检测，检测母乳种钙含量情况",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 22.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 36,
+      "name": "菲佑宁",
+      "category": "健康",
+      "description": "肺癌早筛，避免或减少不必要的CT复查频次",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 100.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 37,
+      "name": "便隐血/转铁蛋白（FOB/TRF）检测",
+      "category": "健康",
+      "description": "同时检测粪便中的血红蛋白和转铁蛋白，用于消化道出血的辅助诊断，快速检测便隐血，预警早期消化系统疾病",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-2019年开门红快检产品",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "快检",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 38,
+      "name": "NAD+含量检测",
+      "category": "健康",
+      "description": "NAD+水平的下降与细胞衰老密切相关，检测NAD+含量可以帮助评估个体的衰老状态。研究表明，NAD+水平随年龄下降是细胞衰老的关键因素和指标，并与退行性疾病有着密切的关系‌。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理癌筛-指尖血",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "指尖血",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 238.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 39,
+      "name": "全癌清“0”",
+      "category": "健康",
+      "description": "综合免疫评估5-40项",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-全癌清“0”",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 40,
+      "name": "免疫量化评估",
+      "category": "健康",
+      "description": "通过分析淋巴细胞亚群评估机体免疫功能，可用于免疫功能评估、免疫相关疾病辅助诊断及疗效监测",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-全癌清“0”",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 41,
+      "name": "TM系列",
+      "category": "健康",
+      "description": "包含肺癌、肝癌、胃癌等多种癌症的早期筛查。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-癌筛",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 42,
+      "name": "全癌追击5年计划",
+      "category": "健康",
+      "description": "通过早期筛查手段，帮助会员连续获得健康风险及趋势",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-全癌追击5年计划",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 43,
+      "name": "DNA甲基化",
+      "category": "健康",
+      "description": "对肠癌、胃癌、食管癌、肺癌等早期筛查",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-DNA甲基化",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 44,
+      "name": "TAT",
+      "category": "健康",
+      "description": "通过侦测癌症信号通路上的多种风险因子，来预警细胞癌变期风险程度，给出对应部位癌变风险提示",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-癌症风险因子",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 3280.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 45,
+      "name": "GP73",
+      "category": "健康",
+      "description": "肝损伤、肝硬化、肝癌等早期筛查",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-高尔基体蛋白73",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 70.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 46,
+      "name": "CTC",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-癌筛CTC",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 47,
+      "name": "FIT定量",
+      "category": "健康",
+      "description": "便隐血量化检测结直肠癌，日本立法2日法选用产品",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": null,
+      "business_type": null,
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 100.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 48,
+      "name": "ctc",
+      "category": "健康",
+      "description": "早期癌症筛查",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": null,
+      "business_type": null,
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 49,
+      "name": "PETCTC",
+      "category": null,
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": null,
+      "project_type": null,
+      "business_type": null,
+      "product_function": null,
+      "product_attribute": null,
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 50,
+      "name": "TK1爱无忧",
+      "category": "健康",
+      "description": "利用TK1作为DNA合成的特殊标志酶的特性，进行肿瘤早期筛查，并针对早筛结果进行个体健康管理。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-TK1爱无忧",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 180.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 51,
+      "name": "ctDNA",
+      "category": "健康",
+      "description": "早期癌症筛查",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": null,
+      "business_type": null,
+      "product_function": "测",
+      "product_attribute": "癌筛",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 52,
+      "name": "基因检测",
+      "category": "健康",
+      "description": "基因检测系列是运用现代化细胞分子遗传学和生物信息技术的精准健康检测平台项目，可了解遗传信息以及健康状况关联的情况，提前了解疾病发生风险。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-基因",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "基因",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 53,
+      "name": "靶向基因检测服务",
+      "category": "健康",
+      "description": "肺癌靶向用药检测、非小细胞肺癌耐药监控、乳腺癌靶向用药化疗用药检测、常见肿瘤化疗用药检测。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-基因",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "基因",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 10.0
+          },
+          {
+            "price": 8.0
+          },
+          {
+            "price": 7.0
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 4.5
+          },
+          {
+            "price": 4.000000000000001
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 54,
+      "name": "核酸检测服务",
+      "category": "健康",
+      "description": "核酸检测",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-上门核酸",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "基因",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 55,
+      "name": "生命方舟计划",
+      "category": "健康",
+      "description": "依托新一代百万位点基因组检测，结合备份、守护、修复等多种健康手段，提供人体健康的生命方舟",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-生命方舟",
+      "business_type": "C",
+      "product_function": "测",
+      "product_attribute": "基因",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 56,
+      "name": "新冠病毒抵抗力（VHR）",
+      "category": "健康",
+      "description": "新冠抗体评估：1、（2019-nCoV）IgM；2、（2019-nCoV）IgG；\n新冠免疫评估：1、（2019-nCoV）IgM；2、（2019-nCoV）IgG；3、IgG；4、IgA；5、IgM；6、C3；7、C4\n多维指标评估：1、（2019-nCoV）IgM；2、（2019-nCoV）IgG；3、IgG；4、IgA；5、IgM；6、C3；7、C4；8、AFP；9、CEA；10、CYFRA21-1；11、NSE；12、SCC；13、CK-MB",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-新冠病毒抵抗力",
+      "business_type": "B",
+      "product_function": "测",
+      "product_attribute": "免疫检测",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 57,
+      "name": "生命存储-免疫细胞储存",
+      "category": "健康",
+      "description": "免疫细胞纯存储服务",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-细胞",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 58,
+      "name": "生命存储-免疫细胞储存+应用权益",
+      "category": "权益",
+      "description": "免疫细胞纯存储服务，含治疗方向的技术应用服务",
+      "pricing_mode": "fixed",
+      "strategy": "权益",
+      "project_type": "健康管理-细胞",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储+应用权益",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 59,
+      "name": "生命存储-生命5G",
+      "category": "权益",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "权益",
+      "project_type": "健康管理-生命5G",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储+应用权益+检测+Car-t+因子",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 60,
+      "name": "生命存储-免疫细胞存储之私人定制",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-生命存储之私人定制",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 61,
+      "name": "生命存储-干细胞储存",
+      "category": "健康",
+      "description": "脂肪干细胞、脐带干细胞、胎盘干细胞、牙髓干细胞等",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-细胞",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 62,
+      "name": "生命存储-nk细胞存储",
+      "category": "健康",
+      "description": "nk细胞存储十年，含细胞扩增",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-细胞",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储类",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 15800.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 63,
+      "name": "海外生殖医学-冻卵/冻精",
+      "category": "健康",
+      "description": "冻卵和冻精是让年龄无限延续的一种方式，年龄的增长或疾病状态会使卵子/精子的质量下降，现代医学可提前将会员的卵子/精子保存在液态氮（-196℃）的环境，以便在需要时延续生命。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-冻卵",
+      "business_type": "B",
+      "product_function": "备",
+      "product_attribute": "存储类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 64,
+      "name": "海外生殖医学-试管婴儿",
+      "category": "健康",
+      "description": "针对不孕不育的夫妻而出现的一种医学手段,它能让精子和卵子在体外结合,从而达到受孕的目的。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-海外生殖医学",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 65,
+      "name": "生命启元-免疫细胞",
+      "category": "管理",
+      "description": "NK细胞1年存储（赠技术服务）",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 66,
+      "name": "生命启元-脐血干细胞",
+      "category": "管理",
+      "description": "脐血干细胞应用",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45800.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 67,
+      "name": "生命启元-脂肪干细胞",
+      "category": "管理",
+      "description": "脂肪细胞应用",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 68,
+      "name": "生命启元-异体干细胞",
+      "category": "管理",
+      "description": "异体细胞应用",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 69,
+      "name": "DC抑苗",
+      "category": "管理",
+      "description": "抗肿瘤灭活抑苗，让免疫系统主动识别肿瘤并高效杀伤，实现降低肿瘤发生，达到预防肿瘤作用",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 70,
+      "name": "瑞金健康守护计划",
+      "category": "权益",
+      "description": "瑞金专项检查+癌症预警+10年存储+1次治疗权益（两次申请机会）",
+      "pricing_mode": "sales",
+      "strategy": "权益",
+      "project_type": "健康管理-瑞金NK计划",
+      "business_type": "D",
+      "product_function": "备",
+      "product_attribute": "存储+应用权益",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 23800.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 71,
+      "name": "SVF膝关节再生修复",
+      "category": "管理",
+      "description": "膝关节再生技术：通过自身脂肪来源的干细胞促进软骨修复；降低炎症损伤，促进组织修复。",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞技术服务",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "应用类",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 38000.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 72,
+      "name": "肾细胞再生因子",
+      "category": "管理",
+      "description": "通过外用细胞再生因子，激发肾细胞自身功能，激活身体机能",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞因子",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 73,
+      "name": "毛囊细胞再生因子",
+      "category": "管理",
+      "description": "外用细胞再生因子，激活毛囊细胞恢复功能",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞因子",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 74,
+      "name": "再生趋化疗法",
+      "category": "管理",
+      "description": "一项源自诺贝尔奖的新世代无细胞疗法，结合了再生医学与纳米级颗粒技术，可应用于不同器官组织细胞修复、再生，满足不同人群抗衰、健康提升需求。",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞因子",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 7980.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 75,
+      "name": "外泌体雾化",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-细胞因子",
+      "business_type": "D",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 150.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 76,
+      "name": "免疫增强",
+      "category": "健康",
+      "description": "调节系统功能，增强免疫力，提高机体抗病能力",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-免疫增强剂",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 720.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 77,
+      "name": "血液净化-血氧动力",
+      "category": "管理",
+      "description": "通过医用臭氧的强氧化性，氧化血液中的脂肪物质与蛋白多糖复合体，刺激机体的非特异性免疫反应，促进白细胞吞噬作用，清除体内杂质，缓解疼痛，有助于免疫力提升，改善内分泌失调症状，改善睡眠、舒缓疲劳等亚健康状况。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-血液净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 78,
+      "name": "血液净化-血液生态重塑",
+      "category": "管理",
+      "description": "利用进口专业设备，对全身血液进行净化，祛除胆固醇、甘油三酯、被杀死的细菌病毒等免疫复合物、有害的低密度脂蛋白等血液垃圾，从而达到血液生态重塑的目的。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-血液净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 79,
+      "name": "肝胆净化",
+      "category": "管理",
+      "description": "通过个性化的处方与细胞因子组合，改善肝功能、促进肝细胞再生，增强肝脏解毒和身体代谢能力。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-肝胆净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 80,
+      "name": "bdh肝靶向因子疗法",
+      "category": "管理",
+      "description": "通过个性化的处方与细胞因子组合，改善肝功能、促进肝细胞再生，增强肝脏解毒和身体代谢能力。",
+      "pricing_mode": "service",
+      "strategy": "管理",
+      "project_type": "健康管理-肝胆净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 81,
+      "name": "bdh血管靶向因子疗法",
+      "category": "管理",
+      "description": "通过个性化的处方与细胞因子组合，改善血管功能、增强血管弹性。",
+      "pricing_mode": "service",
+      "strategy": "管理",
+      "project_type": "健康管理-肝胆净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 82,
+      "name": "bdh神经靶向因子疗法",
+      "category": "管理",
+      "description": "通过个性化的处方与细胞因子组合，改善神经功能、促进神经修复。",
+      "pricing_mode": "service",
+      "strategy": "管理",
+      "project_type": "健康管理-肝胆净化",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 83,
+      "name": "DNA活化疗法（基础版、强化版、巩固版）",
+      "category": "管理",
+      "description": "是抗衰老领域最受欢迎的治疗方法之一，具有激活长寿因子、恢复体力、增进睡眠质量、提高肌肤纹理、缓解大脑疲劳、加快人体代谢、防止机能老化、提升线粒体活性等功能。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-长寿工程",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 84,
+      "name": "NAD+",
+      "category": "管理",
+      "description": "是抗衰老领域最受欢迎的治疗方法之一，具有激活长寿因子、恢复体力、增进睡眠质量、提高肌肤纹理、缓解大脑疲劳、加快人体代谢、防止机能老化、提升线粒体活性等功能。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-长寿工程",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 85,
+      "name": "NMN",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-长寿工程",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 86,
+      "name": "P53基因工程",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-长寿工程",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 87,
+      "name": "多器官消结节",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-乌镇智慧医院",
+      "business_type": "C",
+      "product_function": "治",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 88,
+      "name": "肺部免疫疗法",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-乌镇智慧医院",
+      "business_type": "C",
+      "product_function": "治",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 89,
+      "name": "多器官净化",
+      "category": "管理",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-乌镇智慧医院",
+      "business_type": "C",
+      "product_function": "养",
+      "product_attribute": "净化类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 90,
+      "name": "细胞能量补给站",
+      "category": "管理",
+      "description": "通过个性化的处方与能量因子组合，改善系统各项功能、促进细胞再生，增强身体代谢能力。（美白淡斑、提神健脑、疲劳恢复、睡眠促进、心血管疏通、肠道养护、体质增强、内分泌平衡等多选1）",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-IV能量",
+      "business_type": "B",
+      "product_function": "养",
+      "product_attribute": "因子/药品/保健品/医疗器械",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1980.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 91,
+      "name": "精准体检",
+      "category": "健康",
+      "description": "精准体检项目，是一套全新的以健康风险定位检测为基础，通过大健康数据模型评估出具《1+X精准体检建议书》，进行1+X精准体检的全方位健康管理服务体系。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-精准体检-渠道",
+      "business_type": "B",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 92,
+      "name": "首长体检",
+      "category": "健康",
+      "description": "凭借深耕优质资源，为客户提供国内高端首长级健康管理服务",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-体检",
+      "business_type": "C",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 93,
+      "name": "眼科服务",
+      "category": "健康",
+      "description": "提供眼科就诊和配镜服务",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-体检",
+      "business_type": "C",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 94,
+      "name": "口腔护理",
+      "category": "健康",
+      "description": "口腔洁牙服务",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-体检",
+      "business_type": "C",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 95,
+      "name": "境内外医旅服务",
+      "category": "健康",
+      "description": "远盟拥有专业的国际医疗服务团队，凭借丰富的资源积累，为客户提供多样化的主题医旅服务。豪华舒适的住宿、细致入微的服务、精心安排的行程、国际知名医疗机构，让客户享受—站式的高端医旅服务。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-体检",
+      "business_type": "C",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 96,
+      "name": "年度健康体检管理服务",
+      "category": "健康",
+      "description": "1、私人定制，根据会员自身情况定制专属体检方案；\n2、可协助安排301医院、协和医院等知名三甲医院的高端体检；\n3、专家一对一体检报告解读。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "查",
+      "product_attribute": "体检类",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 97,
+      "name": "AI问诊",
+      "category": "健康",
+      "description": "对话式询问会员症状，根据病情给出概率诊断、就诊科室及康复建议。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 98,
+      "name": "AI问药",
+      "category": "健康",
+      "description": "根据会员描述疾病症状及身体状况，进行对症药物推荐。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 99,
+      "name": "AI导诊",
+      "category": "健康",
+      "description": "根据会员基本信息及疾病症状，推荐就诊科室。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 100,
+      "name": "大专家助诊",
+      "category": "健康",
+      "description": "整合多学科院士专家经验智慧，结合医学数智MedBrain技术，提供包括消化外科、皮肤科、外科学、眼科、呼吸内科、心血管外科、消化内科、血管外科、肿瘤学、神经外科等在内的80种疾病的“诊断或治疗结论确认”的助诊服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": null,
+      "business_type": "A",
+      "product_function": "测",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 49.9
+          },
+          {
+            "price": 39.9
+          },
+          {
+            "price": 29.9
+          },
+          {
+            "price": 19.9
+          },
+          {
+            "price": 9.9
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 101,
+      "name": "健康风险评估",
+      "category": "健康",
+      "description": "为会员提供全生命周期、涵盖全身各大系统高发疾病风险的评测服务。会员通过回答若干个评估问题，系统将自动为用户评估各项疾病的发病风险，并提供评测结果和健康建议。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-健康评估",
+      "business_type": "A",
+      "product_function": "测",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.4
+          },
+          {
+            "price": 1.2
+          },
+          {
+            "price": 1.0
+          },
+          {
+            "price": 0.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 102,
+      "name": "智能健康饮食管理",
+      "category": "管理",
+      "description": "1、根据会员个人信息、既往病史、家族病史、运动能力测评结果、运动习惯，系统推荐运动原则与禁忌、适合的运动项目及运动频率，并个性化定制每周运动课程，提供详细的动作分解指导。\n2、会员通过打卡记录每日运动消耗情况，可获得阶段性分析总结报告（运动周报、运动月报），根据报告中的分析结果调整运动消耗。",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-健康评估",
+      "business_type": "A",
+      "product_function": "养",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.4
+          },
+          {
+            "price": 1.2
+          },
+          {
+            "price": 1.0
+          },
+          {
+            "price": 0.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 103,
+      "name": "智能健康运动管理",
+      "category": "管理",
+      "description": "1、根据会员个人信息、既往病史、家族病史、饮食习惯，系统推荐饮食原则与禁忌、健康食材及摄入量，并个性化定制每日健康食谱（含早中晚三餐及加餐），提供查看食材详情、一键生成购物清单等功能。\n2、会员通过打卡记录每日饮食摄入情况，可实时查看每日饮食情况分析，以及阶段性分析总结报告（饮食周报、饮食月报），根据报告中的分析结果调整饮食摄入。",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "健康管理-健康评估",
+      "business_type": "A",
+      "product_function": "养",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.4
+          },
+          {
+            "price": 1.2
+          },
+          {
+            "price": 1.0
+          },
+          {
+            "price": 0.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 104,
+      "name": "健康评测服务",
+      "category": "健康",
+      "description": "通过问卷方式，了解自身健康问题。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-健康评估",
+      "business_type": "A",
+      "product_function": "测",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.4
+          },
+          {
+            "price": 1.2
+          },
+          {
+            "price": 1.0
+          },
+          {
+            "price": 0.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 105,
+      "name": "综合心理健康测评服务",
+      "category": "健康",
+      "description": "通过综合心理健康测评问卷，从躯体化障碍、强迫症状、人际关系敏感、抑郁情绪、焦虑情绪、敌对情绪、恐怖情绪、偏执和精神病性倾向等方面，对会员进行综合心理健康测评，评估会员在9个方面的心理健康状态。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-健康评估",
+      "business_type": "A",
+      "product_function": "测",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 106,
+      "name": "医疗资讯",
+      "category": "健康",
+      "description": "为会员提供健康常识、生活常识、健康饮食、保健养生知识、心理健康等多方面资讯内容。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 107,
+      "name": "健康视频",
+      "category": "健康",
+      "description": "观看健康视频，了解健康知识",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 108,
+      "name": "健康日历",
+      "category": "健康",
+      "description": "订阅健康日历，获得每日健康新知",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "防",
+      "product_attribute": "智能服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 109,
+      "name": "医疗健康信息咨询服务",
+      "category": "健康",
+      "description": "通过电话方式与具有专业医学背景的专业医生进行一对一交流，解决日常疾病、亚健康管理等问题。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 9.1
+          },
+          {
+            "price": 8.4
+          },
+          {
+            "price": 7.0
+          },
+          {
+            "price": 6.3
+          },
+          {
+            "price": 5.25
+          },
+          {
+            "price": 4.55
+          },
+          {
+            "price": 4.2
+          },
+          {
+            "price": 3.5
+          },
+          {
+            "price": 3.15
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 110,
+      "name": "在职医生在线咨询",
+      "category": null,
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": null,
+      "project_type": null,
+      "business_type": null,
+      "product_function": null,
+      "product_attribute": null,
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 111,
+      "name": "在线健康咨询服务",
+      "category": "健康",
+      "description": "通过图文方式与具有专业医学背景的专业医生进行一对一交流，解决日常疾病、亚健康管理等问题。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 4.55
+          },
+          {
+            "price": 4.2
+          },
+          {
+            "price": 3.5
+          },
+          {
+            "price": 3.15
+          },
+          {
+            "price": 2.625
+          },
+          {
+            "price": 2.275
+          },
+          {
+            "price": 2.1
+          },
+          {
+            "price": 1.75
+          },
+          {
+            "price": 1.575
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 112,
+      "name": "远程视频健康咨询服务",
+      "category": "健康",
+      "description": "通过视频方式与具有专业医学背景的专业医生进行一对一交流，咨询日常疾病、亚健康管理等健康问题。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 34.559999999999995
+          },
+          {
+            "price": 28.799999999999997
+          },
+          {
+            "price": 24.0
+          },
+          {
+            "price": 14.4
+          },
+          {
+            "price": 11.520000000000001
+          },
+          {
+            "price": 9.216000000000001
+          },
+          {
+            "price": 7.372800000000002
+          },
+          {
+            "price": 5.898240000000001
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 113,
+      "name": "心理健康咨询服务",
+      "category": "健康",
+      "description": "针对会员本人的日常身体、心理亚健康及情绪障碍提供相关咨询。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 20.0
+          },
+          {
+            "price": 17.6
+          },
+          {
+            "price": 14.4
+          },
+          {
+            "price": 10.4
+          },
+          {
+            "price": 7.2
+          },
+          {
+            "price": 5.2
+          },
+          {
+            "price": 4.8
+          },
+          {
+            "price": 4.0
+          },
+          {
+            "price": 3.6
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 114,
+      "name": "中医健康咨询服务",
+      "category": "健康",
+      "description": "1、基于中医理论、会员的健康状态，结合会员的需求，提供中医咨询服务，必要时制定适宜的养生保健方案；\n2、养生保健方案可包括按摩、刮痧、拔罐、艾灸、砭术、熏洗等中医药技术方法及中医理论的其他技术方法；\n3、养生方案应包括养生保健内容、方式、时间、频率、注意事项等。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 115,
+      "name": "律师咨询服务",
+      "category": "健康",
+      "description": "为会员提供法律咨询、合同审核或发送律师函以及线下律师咨询折扣等服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 8.0
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 4.5
+          },
+          {
+            "price": 4.0
+          },
+          {
+            "price": 3.5
+          },
+          {
+            "price": 3.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 116,
+      "name": "海外健康咨询服务",
+      "category": "健康",
+      "description": "利用互联网技术和工具，突破地域限制，由海外医疗专家，以音、视频形式为对会员提供远程的健康咨询服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-咨询",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 143.0
+          },
+          {
+            "price": 132.0
+          },
+          {
+            "price": 110.0
+          },
+          {
+            "price": 99.0
+          },
+          {
+            "price": 82.5
+          },
+          {
+            "price": 71.5
+          },
+          {
+            "price": 66.0
+          },
+          {
+            "price": 55.0
+          },
+          {
+            "price": 49.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 117,
+      "name": "自助挂号服务",
+      "category": "健康",
+      "description": "会员可以通过微信“珊瑚家康管家”注册会员，登录到指定页面进行挂号服务。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 118,
+      "name": "对症预约服务",
+      "category": "健康",
+      "description": "会员注册微信“珊瑚健康管家”，登录到指定页面使用专家预约服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 120.0
+          },
+          {
+            "price": 100.0
+          },
+          {
+            "price": 90.0
+          },
+          {
+            "price": 75.0
+          },
+          {
+            "price": 65.0
+          },
+          {
+            "price": 60.0
+          },
+          {
+            "price": 50.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 119,
+      "name": "分诊导医服务（全疾病）",
+      "category": "健康",
+      "description": "提供就医前咨询服务；协助门诊预约服务",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 40.0
+          },
+          {
+            "price": 34.0
+          },
+          {
+            "price": 26.0
+          },
+          {
+            "price": 20.0
+          },
+          {
+            "price": 16.0
+          },
+          {
+            "price": 13.0
+          },
+          {
+            "price": 11.0
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 8.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 120,
+      "name": "分诊导医服务（限重疾）",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 28.0
+          },
+          {
+            "price": 23.799999999999997
+          },
+          {
+            "price": 18.2
+          },
+          {
+            "price": 14.0
+          },
+          {
+            "price": 11.2
+          },
+          {
+            "price": 9.1
+          },
+          {
+            "price": 7.699999999999999
+          },
+          {
+            "price": 6.3
+          },
+          {
+            "price": 5.6
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 121,
+      "name": "分诊服务",
+      "category": "健康",
+      "description": "提供就医前咨询服务；协助门诊预约服务。不指定医院",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 20.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 122,
+      "name": "转诊导医服务",
+      "category": "健康",
+      "description": "提供就医陪同服务；协助门诊预约服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 60.0
+          },
+          {
+            "price": 51.0
+          },
+          {
+            "price": 39.0
+          },
+          {
+            "price": 30.0
+          },
+          {
+            "price": 24.0
+          },
+          {
+            "price": 19.5
+          },
+          {
+            "price": 16.5
+          },
+          {
+            "price": 13.5
+          },
+          {
+            "price": 12.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 123,
+      "name": "专家门诊预约服务",
+      "category": "健康",
+      "description": "全疾病",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "挂号",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 20.0
+          },
+          {
+            "price": 16.0
+          },
+          {
+            "price": 14.5
+          },
+          {
+            "price": 13.0
+          },
+          {
+            "price": 11.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 124,
+      "name": "全疾病就医绿通服务",
+      "category": "健康",
+      "description": "为会员提供全疾病绿色通道服务，可包含健康咨询、门诊预约、检查加急、住院/手术协调、就医陪同、康复追踪等服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          },
+          {
+            "price": 26.0
+          },
+          {
+            "price": 25.0
+          },
+          {
+            "price": 22.0
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 16.0
+          },
+          {
+            "price": 14.0
+          },
+          {
+            "price": 12.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 125,
+      "name": "十强时通服务",
+      "category": "健康",
+      "description": "为会员提供十强医院绿色通道服务，解决会员全疾病/重大疾病就医问题。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 126,
+      "name": "重大疾病绿色通道服务（基础）/服务平台",
+      "category": "健康",
+      "description": "为首次罹患重大疾病的会员提供重大疾病绿色通道服务，包含重疾咨询、二次诊断、就医陪同、住院/手术协调、康复追踪等服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 22.5
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 15.0
+          },
+          {
+            "price": 13.5
+          },
+          {
+            "price": 11.25
+          },
+          {
+            "price": 9.75
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 7.5
+          },
+          {
+            "price": 6.75
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 127,
+      "name": "重大疾病绿色通道服务（升级）/服务平台",
+      "category": "健康",
+      "description": "为首次罹患重大疾病的会员提供重大疾病绿色通道服务，包含重疾咨询、二次诊断、检查加急、二次诊疗意见、住院/手术协调、就医陪同、康复追踪等服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 30.0
+          },
+          {
+            "price": 27.0
+          },
+          {
+            "price": 22.5
+          },
+          {
+            "price": 19.5
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 15.0
+          },
+          {
+            "price": 13.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 128,
+      "name": "质子重离子绿通服务",
+      "category": "健康",
+      "description": "收集会员疾病相关资料并进行整理，建立患者健康档案，判断是否符合质子重离子绿通服务标准，以便快速启动质子重离子就医绿色通道服务；\n2、协助预约质子重离子医院知名专家，解决重大疾病治疗问题。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 7.5
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 4.5
+          },
+          {
+            "price": 3.75
+          },
+          {
+            "price": 3.25
+          },
+          {
+            "price": 3.0
+          },
+          {
+            "price": 2.5
+          },
+          {
+            "price": 2.25
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 129,
+      "name": "PET/MR绿色通道服务（基础）",
+      "category": "健康",
+      "description": "为首次罹患重大疾病的会员提供PET/MR绿色通道服务，利用PET/MR灵敏度高、准确性好，且无电离辐射的特性，实现对病灶的精准定位，辅助提高检查精准度及治疗方案最优化。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-PET/MR绿通",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 22.5
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 15.0
+          },
+          {
+            "price": 13.5
+          },
+          {
+            "price": 11.25
+          },
+          {
+            "price": 9.75
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 7.5
+          },
+          {
+            "price": 6.75
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 130,
+      "name": "PET/MR绿色通道服务（升级）",
+      "category": "健康",
+      "description": "为首次罹患重大疾病的会员提供PET/MR绿色通道服务，利用PET/MR灵敏度高、准确性好，且无电离辐射的特性，实现对病灶的精准定位，辅助提高检查精准度及治疗方案最优化。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-PET/MR绿通",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 30.0
+          },
+          {
+            "price": 27.0
+          },
+          {
+            "price": 22.5
+          },
+          {
+            "price": 19.5
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 15.0
+          },
+          {
+            "price": 13.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 131,
+      "name": "住院/手术协调服务（重疾）",
+      "category": "健康",
+      "description": "为重疾会员提供国内三甲医院住院/手术协调协助服务",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 48.0
+          },
+          {
+            "price": 40.8
+          },
+          {
+            "price": 31.2
+          },
+          {
+            "price": 24.0
+          },
+          {
+            "price": 19.2
+          },
+          {
+            "price": 15.6
+          },
+          {
+            "price": 13.2
+          },
+          {
+            "price": 10.8
+          },
+          {
+            "price": 9.6
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 132,
+      "name": "住院/手术协调服务（全疾病）",
+      "category": "健康",
+      "description": "为会员提供国内三甲医院住院/手术协调协助服务",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 80.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 133,
+      "name": "国内二次诊疗意见服务",
+      "category": "健康",
+      "description": "国内医生专家根据会员病情描述和医疗资料进行二次诊断服务，并给出书面《第二诊疗意见报告书》",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 13.5
+          },
+          {
+            "price": 10.8
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 8.1
+          },
+          {
+            "price": 6.75
+          },
+          {
+            "price": 5.85
+          },
+          {
+            "price": 5.4
+          },
+          {
+            "price": 4.5
+          },
+          {
+            "price": 4.05
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 134,
+      "name": "快速检查加急服务",
+      "category": "健康",
+      "description": "为会员提供B超、CT、核磁、胃肠镜、肾穿、腰穿等检查加急协调服务",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 20.4
+          },
+          {
+            "price": 15.6
+          },
+          {
+            "price": 12.0
+          },
+          {
+            "price": 9.6
+          },
+          {
+            "price": 7.8
+          },
+          {
+            "price": 6.6
+          },
+          {
+            "price": 5.4
+          },
+          {
+            "price": 4.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 135,
+      "name": "多学科会诊（MDT）服务",
+      "category": "健康",
+      "description": "由指定医疗机构，多学科资深专家以共同讨论的方式，为会员制定个性化诊疗方案。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 18.0
+          },
+          {
+            "price": 14.4
+          },
+          {
+            "price": 12.0
+          },
+          {
+            "price": 10.8
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 7.8
+          },
+          {
+            "price": 7.2
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 5.4
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 136,
+      "name": "就医陪同服务（限重疾）",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪诊",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 16.5
+          },
+          {
+            "price": 14.0
+          },
+          {
+            "price": 11.5
+          },
+          {
+            "price": 9.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 137,
+      "name": "就医陪同服务（全疾病）",
+      "category": "健康",
+      "description": "协助会员了解就医流程并进行取号、划价、缴费、取药、协助化验、协助手续办理等事项。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪诊",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          },
+          {
+            "price": 25.5
+          },
+          {
+            "price": 21.0
+          },
+          {
+            "price": 16.5
+          },
+          {
+            "price": 13.5
+          },
+          {
+            "price": 12.0
+          },
+          {
+            "price": 10.5
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 7.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 138,
+      "name": "快捷医疗费用垫付服务（保司判责）",
+      "category": "健康",
+      "description": "为被保险期内的出险会员提供其保险责任保额范围内或保险公司授权许可的额度范围内的医疗费用垫付服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 35.0
+          },
+          {
+            "price": 33.25
+          },
+          {
+            "price": 31.5
+          },
+          {
+            "price": 28.0
+          },
+          {
+            "price": 21.0
+          },
+          {
+            "price": 17.5
+          },
+          {
+            "price": 14.0
+          },
+          {
+            "price": 12.25
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 139,
+      "name": "快捷医疗费用垫付服务（远盟判责）",
+      "category": "健康",
+      "description": "为被保险期内的出险会员提供其保险责任保额范围内或保险公司授权许可的额度范围内的医疗费用垫付服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.5
+          },
+          {
+            "price": 43.225
+          },
+          {
+            "price": 40.95
+          },
+          {
+            "price": 36.4
+          },
+          {
+            "price": 27.3
+          },
+          {
+            "price": 22.75
+          },
+          {
+            "price": 18.2
+          },
+          {
+            "price": 15.925
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 140,
+      "name": "闪垫付系列",
+      "category": null,
+      "description": "1、为被保险期内的出险会员提供其保险责任保额范围内或保险公司授权许可的额度范围内的费用垫付服务。\n2、包含急救车费用垫付、急诊/门诊费用垫付、住院/手术费用垫付、特药费用垫付、伤残补助费用垫付服务等",
+      "pricing_mode": "fixed",
+      "strategy": null,
+      "project_type": null,
+      "business_type": null,
+      "product_function": null,
+      "product_attribute": null,
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 141,
+      "name": "住院直付",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 0.95
+          },
+          {
+            "price": 0.9473684210526315
+          },
+          {
+            "price": 0.8888888888888888
+          },
+          {
+            "price": 0.75
+          },
+          {
+            "price": 0.8333333333333334
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 142,
+      "name": "核保理赔",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 143,
+      "name": "特药费用垫付服务",
+      "category": "健康",
+      "description": "为被保险期内的出险会员提供其保险责任保额范围内或保险公司授权许可的额度范围内的特药费用垫付服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 2.0
+          },
+          {
+            "price": 1.8
+          },
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 144,
+      "name": "协助理赔材料收集服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 145,
+      "name": "异地转诊路费垫付服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "垫付",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 146,
+      "name": "院内照护服务（重疾）",
+      "category": "健康",
+      "description": "专业护理人员，24小时服务、照顾长者、病者，初生婴儿、幼童、孕妇以及产妇不在服务范围内",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪护",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 30.0
+          },
+          {
+            "price": 23.0
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 12.5
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 6.8
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 3.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 147,
+      "name": "院内照护服务（全疾病）",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪护",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 27.0
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 12.0
+          },
+          {
+            "price": 8.8
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 4.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 148,
+      "name": "院中探访服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪诊",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 149,
+      "name": "院后照护服务（重疾版）",
+      "category": "健康",
+      "description": "专业医护人员为会员提供院后限时特色服务，上门打针、伤口换药、采样、留置胃管/导尿、外伤伤口拆线、雾化护理、吸痰护理、糖尿病足溃疡护理等。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪护",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 36.0
+          },
+          {
+            "price": 28.0
+          },
+          {
+            "price": 22.0
+          },
+          {
+            "price": 13.0
+          },
+          {
+            "price": 11.0
+          },
+          {
+            "price": 10.0
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 7.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 150,
+      "name": "院后照护服务（全疾病版）",
+      "category": "健康",
+      "description": "专业医护人员为会员提供院后限时特色服务，上门打针、伤口换药、采样、留置胃管/导尿、外伤伤口拆线、雾化护理、吸痰护理、糖尿病足溃疡护理等。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "陪护",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 25.0
+          },
+          {
+            "price": 16.0
+          },
+          {
+            "price": 14.0
+          },
+          {
+            "price": 12.0
+          },
+          {
+            "price": 11.0
+          },
+          {
+            "price": 9.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 151,
+      "name": "院后康复服务",
+      "category": "健康",
+      "description": "1、为会员提供术后干预及康护服务；\n2、为会员制定康复管理计划，并通过远程指导会员及家属执行计划；\n3、提供康复绿通服务；\n4、提供复诊绿通服务；\n5、根据会员需求，为会员提供康复期心理咨询服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "康复",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 25.0
+          },
+          {
+            "price": 22.0
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 13.0
+          },
+          {
+            "price": 9.0
+          },
+          {
+            "price": 6.5
+          },
+          {
+            "price": 6.0
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 4.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 152,
+      "name": "上门居家康复指导",
+      "category": null,
+      "description": "由执业护士上门根据服务对象身体状态，按需提供必要的服药指导、伤口护理指导、饮食护理指导、皮肤护理指导、健康咨询等服务，帮助患者减轻功能障碍，提升生活自理能力。",
+      "pricing_mode": "fixed",
+      "strategy": null,
+      "project_type": null,
+      "business_type": null,
+      "product_function": null,
+      "product_attribute": null,
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 153,
+      "name": "居家专科康复",
+      "category": null,
+      "description": "有康复师根据病例医嘱和服务对象身体状况，上门为术后/病后服务对象提供关节活动训练、肌肉力量训练、日常生活技能训练、预防血栓等康复服务。",
+      "pricing_mode": "fixed",
+      "strategy": null,
+      "project_type": null,
+      "business_type": null,
+      "product_function": null,
+      "product_attribute": null,
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 154,
+      "name": "中医理疗服务",
+      "category": "健康",
+      "description": "安排具有中医理疗资格证的中医理疗师上门为会员提供常规理疗服务。包括：推拿、按摩等非侵入性服务。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "养",
+      "product_attribute": "中医",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 155,
+      "name": "优惠购药服务",
+      "category": "健康",
+      "description": "为会员提供自主线上购药服务，涵盖日常生活常所需药品，所购药品可在1-3个工作日内快递到家（偏远地区除外）",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.4
+          },
+          {
+            "price": 1.2
+          },
+          {
+            "price": 1.0
+          },
+          {
+            "price": 0.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 156,
+      "name": "药健康服务",
+      "category": "健康",
+      "description": "购药打折卡",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-药健康",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 80.0
+          },
+          {
+            "price": 50.0
+          },
+          {
+            "price": 45.0
+          },
+          {
+            "price": 40.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 157,
+      "name": "院外送药服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 158,
+      "name": "全球找药服务",
+      "category": "健康",
+      "description": "根据会员提供的病历、药品处方等资料，协助会员获取特药购药通道服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 4.5
+          },
+          {
+            "price": 3.6
+          },
+          {
+            "price": 3.0
+          },
+          {
+            "price": 2.7
+          },
+          {
+            "price": 2.25
+          },
+          {
+            "price": 1.95
+          },
+          {
+            "price": 1.8
+          },
+          {
+            "price": 1.5
+          },
+          {
+            "price": 1.35
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 159,
+      "name": "海外就医服务",
+      "category": "健康",
+      "description": "由专业的国际医疗服务团队，协助会员前往境外其他国家就医，并可提供全程就医服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 78.0
+          },
+          {
+            "price": 72.0
+          },
+          {
+            "price": 60.0
+          },
+          {
+            "price": 48.0
+          },
+          {
+            "price": 42.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 30.0
+          },
+          {
+            "price": 27.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 160,
+      "name": "海外第二诊疗意见服务",
+      "category": "健康",
+      "description": "通过收集会员必要的医疗资料（如诊断证明、结果报告等），由海外医生专家针对会员的病情描述和医疗资料给出书面《第二诊疗意见报告书》",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 45.0
+          },
+          {
+            "price": 36.0
+          },
+          {
+            "price": 30.0
+          },
+          {
+            "price": 27.0
+          },
+          {
+            "price": 22.5
+          },
+          {
+            "price": 19.5
+          },
+          {
+            "price": 18.0
+          },
+          {
+            "price": 15.0
+          },
+          {
+            "price": 13.5
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 161,
+      "name": "海外视频会诊服务",
+      "category": "健康",
+      "description": " 海外专家通过视频会诊，为会员提供最优诊疗方案。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 88.0
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 162,
+      "name": "香港转诊导医服务",
+      "category": "健康",
+      "description": "为会员提供香港医疗机构的转诊导医服务，包含二次诊断服务、就医陪同服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 128.0
+          },
+          {
+            "price": 115.2
+          },
+          {
+            "price": 102.4
+          },
+          {
+            "price": 89.6
+          },
+          {
+            "price": 76.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 163,
+      "name": "香港住院手术协调服务",
+      "category": "健康",
+      "description": "为会员提供香港医疗机构的住院手术协调服务，包含住院协调服务、手术协调服务、就医陪同服务。",
+      "pricing_mode": "sales",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 168.0
+          },
+          {
+            "price": 151.2
+          },
+          {
+            "price": 134.4
+          },
+          {
+            "price": 117.6
+          },
+          {
+            "price": 100.8
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 164,
+      "name": "疫苗接种咨询服务",
+      "category": "健康",
+      "description": "根据会员健康水平，推荐适合且可促进健康预防疾病的疫苗。根据会员所在地推荐疫苗接种单位。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "备",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 165,
+      "name": "疫苗绿通服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "备",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 166,
+      "name": "贵宾出行服务",
+      "category": "健康",
+      "description": "提供机场贵宾休息室、境内高铁站休息室、机场候机时快速安检通道、会员折扣购买休息室、接送机、饭票等服务。",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "绿通",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 167,
+      "name": "宠物寄养服务",
+      "category": "健康",
+      "description": null,
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "就医/绿通",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 168,
+      "name": "私人医生服务",
+      "category": "健康",
+      "description": "会员通过“珊瑚健康管家”签约私人医生和健康管理师，由签约的私人医生服务团队为会员提供健康档案管理、健康体检、健康风险评估，健康管理，日常健康咨询等专属综合健康管理服务",
+      "pricing_mode": "fixed",
+      "strategy": "健康",
+      "project_type": "健康管理-私人签约医生",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "咨询",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 169,
+      "name": "慢病管理",
+      "category": "管理",
+      "description": "签约的家庭医生为会员制定全流程慢病管理指导方案，包括高血压、高血脂、高血糖、高尿酸慢病管理方案。",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "健康管理-医疗",
+      "business_type": "A",
+      "product_function": "管",
+      "product_attribute": "慢病",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 170,
+      "name": "互联网问诊购药服务-图文",
+      "category": "管理",
+      "description": "为会员提供医事咨询服务、电子处方服务和购药服务",
+      "pricing_mode": "sales",
+      "strategy": "管理",
+      "project_type": "数字健康-互联网门诊",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": [
+          {
+            "price": 6.5
+          },
+          {
+            "price": 5.8
+          },
+          {
+            "price": 5.0
+          },
+          {
+            "price": 4.5
+          },
+          {
+            "price": 3.6
+          },
+          {
+            "price": 3.2
+          },
+          {
+            "price": 2.9
+          },
+          {
+            "price": 2.5
+          },
+          {
+            "price": 2.2
+          }
+        ]
+      },
+      "status": "active",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    },
+    {
+      "id": 171,
+      "name": "互联网问诊购药服务-视频",
+      "category": "管理",
+      "description": "为会员提供医事咨询服务、电子处方服务和购药服务",
+      "pricing_mode": "fixed",
+      "strategy": "管理",
+      "project_type": "数字健康-互联网门诊",
+      "business_type": "A",
+      "product_function": "治",
+      "product_attribute": "药品服务",
+      "pricing_rules": {
+        "options": []
+      },
+      "status": "pending_activation",
+      "occurrenceRate": 1.0,
+      "sortOrder": 0,
+      "created_at": "2026-04-22T16:16:43",
+      "updated_at": "2026-04-22T16:16:43"
+    }
+  ],
+  "coefficients": [
+    {
+      "id": 1,
+      "type": "age",
+      "label": "0-65岁",
+      "value": 1.0,
+      "sort_order": 0
+    },
+    {
+      "id": 2,
+      "type": "age",
+      "label": "0-70岁",
+      "value": 1.1,
+      "sort_order": 1
+    },
+    {
+      "id": 3,
+      "type": "age",
+      "label": "0-75岁",
+      "value": 1.2,
+      "sort_order": 2
+    },
+    {
+      "id": 4,
+      "type": "age",
+      "label": "0-80岁",
+      "value": 1.5,
+      "sort_order": 3
+    },
+    {
+      "id": 5,
+      "type": "age",
+      "label": "不限年龄",
+      "value": 2.0,
+      "sort_order": 4
+    },
+    {
+      "id": 6,
+      "type": "scale",
+      "label": "1000以下",
+      "value": 2.5,
+      "sort_order": 0
+    },
+    {
+      "id": 7,
+      "type": "scale",
+      "label": "1000-3000",
+      "value": 2.0,
+      "sort_order": 1
+    },
+    {
+      "id": 8,
+      "type": "scale",
+      "label": "3001-5000",
+      "value": 1.7,
+      "sort_order": 2
+    },
+    {
+      "id": 9,
+      "type": "scale",
+      "label": "5001-1万",
+      "value": 1.5,
+      "sort_order": 3
+    },
+    {
+      "id": 10,
+      "type": "scale",
+      "label": "1万-5万",
+      "value": 1.2,
+      "sort_order": 4
+    },
+    {
+      "id": 11,
+      "type": "scale",
+      "label": "5万-10万",
+      "value": 1.0,
+      "sort_order": 5
+    },
+    {
+      "id": 12,
+      "type": "scale",
+      "label": "10万-20万",
+      "value": 0.9,
+      "sort_order": 6
+    },
+    {
+      "id": 13,
+      "type": "scale",
+      "label": "20万-50万",
+      "value": 0.8,
+      "sort_order": 7
+    },
+    {
+      "id": 14,
+      "type": "scale",
+      "label": "50万-100万",
+      "value": 0.7,
+      "sort_order": 8
+    },
+    {
+      "id": 15,
+      "type": "scale",
+      "label": "100万以上",
+      "value": 0.6,
+      "sort_order": 9
+    },
+    {
+      "id": 16,
+      "type": "channel",
+      "label": "保险机构",
+      "value": 1.0,
+      "sort_order": 0
+    },
+    {
+      "id": 17,
+      "type": "channel",
+      "label": "非保险金融机构",
+      "value": 1.5,
+      "sort_order": 1
+    },
+    {
+      "id": 18,
+      "type": "channel",
+      "label": "其他企业团体",
+      "value": 2.0,
+      "sort_order": 2
+    },
+    {
+      "id": 19,
+      "type": "channel",
+      "label": "To C",
+      "value": 3.0,
+      "sort_order": 3
+    },
+    {
+      "id": 20,
+      "type": "duration",
+      "label": "1年期",
+      "value": 1.0,
+      "sort_order": 0
+    },
+    {
+      "id": 21,
+      "type": "duration",
+      "label": "3年期",
+      "value": 3.0,
+      "sort_order": 1
+    },
+    {
+      "id": 22,
+      "type": "duration",
+      "label": "5年期",
+      "value": 5.0,
+      "sort_order": 2
+    },
+    {
+      "id": 23,
+      "type": "duration",
+      "label": "10年期",
+      "value": 15.0,
+      "sort_order": 3
+    },
+    {
+      "id": 24,
+      "type": "duration",
+      "label": "20年期",
+      "value": 20.0,
+      "sort_order": 4
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "SmartQuote - 智能报价计算平台",
+  "description": "一个集成了定制化测算与标准化产品报价的双轨智能平台。支持精算系数调整、动态定价模型配置以及基于 Gemini 的智能报价分析。",
+  "requestFramePermissions": []
+}

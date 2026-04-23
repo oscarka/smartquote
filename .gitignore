@@ -1,0 +1,15 @@
+# Python
+api/venv/
+api/__pycache__/
+api/instance/
+api/*.db
+api/flask.log
+api/.env
+
+# Node
+smartquote/node_modules/
+smartquote/dist/
+smartquote/.env.local
+
+# 系统
+.DS_Store

@@ -15,6 +15,16 @@ SUPABASE_SERVICE_ROLE_KEY = os.getenv('SUPABASE_SERVICE_ROLE_KEY', '')
 # 可选：如果提供了 anon key，也可以使用（但 service_role 更安全）
 SUPABASE_ANON_KEY = os.getenv('SUPABASE_ANON_KEY', '')
 
+def _service_headers() -> dict:
+    """Build Auth Admin headers supporting both legacy service_role JWT and sb_secret_ keys."""
+    headers = {
+        'apikey': SUPABASE_SERVICE_ROLE_KEY,
+        'Content-Type': 'application/json',
+    }
+    if SUPABASE_SERVICE_ROLE_KEY and not SUPABASE_SERVICE_ROLE_KEY.startswith('sb_'):
+        headers['Authorization'] = f'Bearer {SUPABASE_SERVICE_ROLE_KEY}'
+    return headers
+
 def verify_token(token: str) -> Optional[dict]:
     """
     通过 Supabase API 验证 JWT Token（不需要 JWT_SECRET）
@@ -147,11 +157,7 @@ def register_user(email: str, password: str) -> dict:
     try:
         # 使用 Admin API 创建用户：不触发确认邮件，且直接写入审核状态
         url = f"{SUPABASE_URL}/auth/v1/admin/users"
-        headers = {
-            'apikey': SUPABASE_SERVICE_ROLE_KEY,
-            'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-            'Content-Type': 'application/json'
-        }
+        headers = _service_headers()
         data = {
             'email': email,
             'password': password,
@@ -284,11 +290,7 @@ def login_user(email: str, password: str) -> dict:
                     user_id = None
                     # 先尝试通过邮箱查找用户（需要列出所有用户）
                     admin_url = f"{SUPABASE_URL}/auth/v1/admin/users"
-                    admin_headers = {
-                        'apikey': SUPABASE_SERVICE_ROLE_KEY,
-                        'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-                        'Content-Type': 'application/json'
-                    }
+                    admin_headers = _service_headers()
                     admin_response = requests.get(admin_url, headers=admin_headers, timeout=10)
                     if admin_response.status_code == 200:
                         users = admin_response.json().get('users', [])
@@ -374,11 +376,7 @@ def get_user_by_id(user_id: str) -> Optional[dict]:
     
     try:
         url = f"{SUPABASE_URL}/auth/v1/admin/users/{user_id}"
-        headers = {
-            'apikey': SUPABASE_SERVICE_ROLE_KEY,
-            'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-            'Content-Type': 'application/json'
-        }
+        headers = _service_headers()
         
         response = requests.get(url, headers=headers, timeout=10)
         
@@ -402,11 +400,7 @@ def list_pending_users() -> list:
     
     try:
         url = f"{SUPABASE_URL}/auth/v1/admin/users"
-        headers = {
-            'apikey': SUPABASE_SERVICE_ROLE_KEY,
-            'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-            'Content-Type': 'application/json'
-        }
+        headers = _service_headers()
         
         response = requests.get(url, headers=headers, timeout=10)
         
@@ -453,11 +447,7 @@ def approve_user(user_id: str, approved_by: str) -> dict:
     
     try:
         url = f"{SUPABASE_URL}/auth/v1/admin/users/{user_id}"
-        headers = {
-            'apikey': SUPABASE_SERVICE_ROLE_KEY,
-            'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-            'Content-Type': 'application/json'
-        }
+        headers = _service_headers()
         data = {
             'app_metadata': {
                 'status': 'approved',
@@ -505,11 +495,7 @@ def reject_user(user_id: str, rejected_by: str) -> dict:
     
     try:
         url = f"{SUPABASE_URL}/auth/v1/admin/users/{user_id}"
-        headers = {
-            'apikey': SUPABASE_SERVICE_ROLE_KEY,
-            'Authorization': f'Bearer {SUPABASE_SERVICE_ROLE_KEY}',
-            'Content-Type': 'application/json'
-        }
+        headers = _service_headers()
         
         response = requests.delete(url, headers=headers, timeout=10)
         
